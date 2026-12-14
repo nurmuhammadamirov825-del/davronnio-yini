@@ -1,0 +1,6 @@
+{
+  "name": "Apex GT Circuit",
+  "description": "Realistic 3D GT motorsport circuit racing game with dynamic vehicle physics, AI rivals, procedural engine audio, and telemetry HUD.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
